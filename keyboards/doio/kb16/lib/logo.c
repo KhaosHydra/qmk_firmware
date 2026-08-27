@@ -15,6 +15,8 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+#ifdef OLED_ENABLE
+
 #include "oled_driver.h"
 #include "progmem.h"
 
@@ -60,3 +62,5 @@ void render_logo(void) {
 
     oled_write_raw_P(doio[0], ANIM_SIZE);
 }
+
+#endif // OLED_ENABLE

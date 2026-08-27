@@ -23,3 +23,9 @@
     #define I2C1_SDA_PIN B11
     #define I2C_DRIVER I2CD2
 #endif
+
+// #ifdef RGB_MATRIX_ENABLE
+//     #define WS2812_PWM_DRIVER PWMD1     // TIM1
+//     #define WS2812_PWM_CHANNEL 3        // TIM1_CH3 (1-indexed, matches datasheet)
+//     // WS2812_PWM_PAL_MODE not needed — ignored on STM32F103 (GPIOv1)
+// #endif

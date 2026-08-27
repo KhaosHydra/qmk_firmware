@@ -15,6 +15,8 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
  */
 
+#ifdef OLED_ENABLE
+
 #include "oled_driver.h"
 #include "action_layer.h"
 #include "progmem.h"
@@ -167,3 +169,5 @@ void render_layer_status(void) {
 
     oled_write_raw_P(layer_status[get_highest_layer(layer_state)], sizeof(layer_status[0]));
 }
+
+#endif // OLED_ENABLE
